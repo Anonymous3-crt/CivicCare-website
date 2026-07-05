@@ -41,7 +41,7 @@ export const hospitals = [
   {
     id: 2,
     name: 'Reddington Hospital',
-    image: 'https://images.unsplash.com/photo-1551927411-7e7f1e28b6cc?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=600&h=400&fit=crop',
     rating: 4.6,
     address: '12 Idowu Martins St, Victoria Island, Lagos',
     phone: '+234 1 271 2345',
@@ -64,13 +64,13 @@ export const hospitals = [
     ],
     gallery: [
       'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=600&h=400&fit=crop',
-      'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop',
+      'https://images.unsplash.com/photo-1551076805-e1869033e561?w=600&h=400&fit=crop',
     ],
   },
   {
     id: 3,
     name: 'St. Nicholas Hospital',
-    image: 'https://images.unsplash.com/photo-1587351021759-3772687fe598?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=600&h=400&fit=crop',
     rating: 4.5,
     address: '57 Campbell St, Lagos Island, Lagos',
     phone: '+234 1 263 5678',
@@ -90,13 +90,13 @@ export const hospitals = [
       { id: 6, name: 'Kunle Akin', rating: 5, comment: 'Best maternity care in the city.', date: '2026-05-22' },
     ],
     gallery: [
-      'https://images.unsplash.com/photo-1551076805-e1869033e561?w=600&h=400&fit=crop',
+      'https://images.unsplash.com/photo-1584820927498-cfe5211fd8bf?w=600&h=400&fit=crop',
     ],
   },
   {
     id: 4,
     name: 'Eko Hospital',
-    image: 'https://images.unsplash.com/photo-1551927411-7e7f1e28b6cc?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600&h=400&fit=crop',
     rating: 4.3,
     address: '21 Mobolaji Bank Anthony Way, Ikeja, Lagos',
     phone: '+234 1 496 7890',
@@ -125,7 +125,7 @@ export const hospitals = [
   {
     id: 5,
     name: 'Lagoon Hospital',
-    image: 'https://images.unsplash.com/photo-1587351021759-3772687fe598?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop',
     rating: 4.7,
     address: '35A, Adeyemo Alakija St, Victoria Island, Lagos',
     phone: '+234 1 461 2345',
@@ -147,13 +147,13 @@ export const hospitals = [
     ],
     gallery: [
       'https://images.unsplash.com/photo-1551076805-e1869033e561?w=600&h=400&fit=crop',
-      'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=600&h=400&fit=crop',
+      'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop',
     ],
   },
   {
     id: 6,
     name: 'National Hospital Abuja',
-    image: 'https://images.unsplash.com/photo-1551927411-7e7f1e28b6cc?w=600&h=400&fit=crop',
+    image: 'https://images.unsplash.com/photo-1605810230434-7631ac76ec81?w=600&h=400&fit=crop',
     rating: 4.9,
     address: 'Plot 132, Central District, Abuja',
     phone: '+234 9 523 4567',
@@ -177,9 +177,9 @@ export const hospitals = [
       { id: 12, name: 'Peter Obi', rating: 4, comment: 'Very professional staff.', date: '2026-06-08' },
     ],
     gallery: [
-      'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop',
-      'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=600&h=400&fit=crop',
       'https://images.unsplash.com/photo-1551076805-e1869033e561?w=600&h=400&fit=crop',
+      'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?w=600&h=400&fit=crop',
+      'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=600&h=400&fit=crop',
     ],
   },
 ];
